@@ -69,9 +69,10 @@ build() {
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DDISTRIBUTOR="AUR (package: quickshell-git)" \
     -DDISTRIBUTOR_DEBUGINFO_AVAILABLE=NO \
+    -DNO_PCH=ON \
     -DINSTALL_QML_PREFIX=lib/qt6/qml
 
-  cmake --build build
+  cmake --build build --parallel 1
 }
 
 package() {

@@ -1,0 +1,13 @@
+groups=(illogical-impulse)
+pkgname=illogical-impulse-apps
+pkgver=1.0
+pkgrel=1
+pkgdesc='Illogical Impulse GNOME-first Application Dependencies'
+arch=(any)
+license=(None)
+depends=(
+  gnome-text-editor
+  nautilus
+  resources
+  warp-terminal
+)
